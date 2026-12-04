@@ -610,9 +610,9 @@ url_api = "https://api.github.com/repos/DNSControl/dnscontrol/releases/assets/76
 provenance = "github-attestations"
 
 [[tools."pipx:ansible-core"]]
-version = "2.22.0"
+version = "2.22.1"
 backend = "pipx:ansible-core"
-specifiers = ["2.22.0"]
+specifiers = ["2.22.1"]
 
 [[tools."pipx:ansible-lint"]]
 version = "26.11.1"
