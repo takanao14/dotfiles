@@ -8,7 +8,7 @@ minimum_release_age = "2d"
 
 [tools]
 "aqua:cli/cli" = "2.106.0"
-"aqua:jesseduffield/lazygit" = "0.66.3"
+"aqua:jesseduffield/lazygit" = "0.67.0"
 "aqua:sharkdp/bat" = "0.27.0"
 "aqua:sharkdp/fd" = "10.5.2"
 "aqua:dandavison/delta" = "0.23.0"
