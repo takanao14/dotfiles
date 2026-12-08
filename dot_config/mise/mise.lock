@@ -484,19 +484,21 @@ url = "https://github.com/rossmacarthur/sheldon/releases/download/0.8.6/sheldon-
 url_api = "https://api.github.com/repos/rossmacarthur/sheldon/releases/assets/816183221"
 
 [[tools."aqua:sbstp/kubie"]]
-version = "0.28.0"
+version = "0.28.1"
 backend = "aqua:sbstp/kubie"
-specifiers = ["0.28.0"]
+specifiers = ["0.28.1"]
 
 [tools."aqua:sbstp/kubie"."platforms.linux-arm64"]
-checksum = "sha256:04e85711d515d2a81998677d2cdfd6e3d8943dd050b6cd1a5d29ee837b47913e"
-url = "https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-linux-arm64"
-url_api = "https://api.github.com/repos/kubie-org/kubie/releases/assets/429012150"
+checksum = "sha256:d2677f344e3bf0691795b79c7d03c602db6e5fbece03537f89f8c722c262303a"
+checksum_source = "mise-versions"
+url = "https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm64"
+url_api = "https://api.github.com/repos/kubie-org/kubie/releases/assets/835466292"
 
 [tools."aqua:sbstp/kubie"."platforms.linux-x64"]
-checksum = "sha256:73c33bf140e3a6bf4cb603c371d1189f5bcce85ccc4e48fcfef9cd64642ffead"
-url = "https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-linux-amd64"
-url_api = "https://api.github.com/repos/kubie-org/kubie/releases/assets/429011717"
+checksum = "sha256:9586a0d1014202e193f3f8c04537007ac87f874518f29f8c9be03f1d2de43c62"
+checksum_source = "mise-versions"
+url = "https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-amd64"
+url_api = "https://api.github.com/repos/kubie-org/kubie/releases/assets/835463810"
 
 [[tools."aqua:sharkdp/bat"]]
 version = "0.27.0"
