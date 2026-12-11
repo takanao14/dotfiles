@@ -352,21 +352,21 @@ url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linu
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590794"
 
 [[tools."aqua:k0sproject/k0sctl"]]
-version = "0.34.0"
+version = "0.35.0"
 backend = "aqua:k0sproject/k0sctl"
-specifiers = ["0.34.0"]
+specifiers = ["0.35.0"]
 
 [tools."aqua:k0sproject/k0sctl"."platforms.linux-arm64"]
-checksum = "sha256:485b977ac406e040a5db4e314d142a3a5db382a8af5085fe4d39404f7ab9c585"
+checksum = "sha256:9b2a4613a68b19d2a5ebc608f8e43f3abbe9c7372d84e0e2041e492ab08742fd"
 checksum_source = "mise-versions"
-url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-linux-arm64"
-url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/800189639"
+url = "https://github.com/k0sproject/k0sctl/releases/download/v0.35.0/k0sctl-linux-arm64"
+url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/854264815"
 
 [tools."aqua:k0sproject/k0sctl"."platforms.linux-x64"]
-checksum = "sha256:49439684e52a601924136ae8aa4aff81330c1976de8fe21d8a9a687fd68058ba"
+checksum = "sha256:ae004109ef3e6af43ab15a88d755d593951101849fee018a64b6401c647561ff"
 checksum_source = "mise-versions"
-url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-linux-amd64"
-url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/800189629"
+url = "https://github.com/k0sproject/k0sctl/releases/download/v0.35.0/k0sctl-linux-amd64"
+url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/854264818"
 
 [[tools."aqua:kubernetes-sigs/krew"]]
 version = "0.5.0"
