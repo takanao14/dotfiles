@@ -17,9 +17,15 @@ if [ "$(uname)" = "Linux" ]; then
   done
   unset _mise_path
 
-  if [ -z "${HELM_PLUGINS:-}" ] && [ -d /usr/local/share/helm/plugins ]; then
-    export HELM_PLUGINS=/usr/local/share/helm/plugins
-  fi
+  case "${HELM_PLUGINS:-}" in
+    ""|/usr/local/share/helm/plugins)
+      if [ -d "$HOME/.local/share/helm/plugins/helm-diff" ]; then
+        export HELM_PLUGINS="$HOME/.local/share/helm/plugins"
+      elif [ -d /usr/local/share/helm/plugins ]; then
+        export HELM_PLUGINS=/usr/local/share/helm/plugins
+      fi
+      ;;
+  esac
 fi
 
 export PATH
