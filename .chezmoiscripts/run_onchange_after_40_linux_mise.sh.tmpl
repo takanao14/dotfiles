@@ -78,7 +78,7 @@ cleanup_tmp_paths() {
 trap cleanup_tmp_paths EXIT
 
 mise_version_matches() {
-    [[ -x "$MISE_BIN" ]] && "$MISE_BIN" --version 2>/dev/null | grep -q "^${MISE_VERSION} "
+    [[ -x "$MISE_BIN" ]] && "$MISE_BIN" --version 2>/dev/null | grep "^${MISE_VERSION} " >/dev/null
 }
 
 install_mise() {

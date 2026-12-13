@@ -64,7 +64,7 @@ generate_ansible_completion() {
     }
     # mise shims can be binaries; only read an interpreter from a shebang.
     interpreter=''
-    if head -c 2 "$command_path" | LC_ALL=C grep -q '^#!'; then
+    if head -c 2 "$command_path" | LC_ALL=C grep '^#!' >/dev/null; then
         interpreter="$(head -n 1 "$command_path")"
         interpreter="${interpreter#\#!}"
     fi
@@ -100,7 +100,7 @@ use_zsh_ansible_completion() {
         for dir in $fpath; do
             [[ $dir == $HOME/.zfunc ]] && continue
             [[ -f $dir/_ansible ]] || continue
-            head -n 1 "$dir/_ansible" | grep -Eq "^#compdef .*ansible-playbook"
+            head -n 1 "$dir/_ansible" | grep -E "^#compdef .*ansible-playbook" >/dev/null
             exit $?
         done
         exit 1
@@ -112,7 +112,7 @@ remove_generated_ansible_completion() {
     local destination="${ZFUNC_DIR}/_${command_name}"
     [[ -f "$destination" ]] || return 0
 
-    if head -n 1 "$destination" | grep -Fxq "#compdef ${command_name}" &&
+    if head -n 1 "$destination" | grep -Fx "#compdef ${command_name}" >/dev/null &&
         { grep -Fq '__python_argcomplete_run()' "$destination" ||
           grep -Fq "_describe 'options' cli_options" "$destination"; }; then
         rm -f "$destination"

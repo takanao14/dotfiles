@@ -15,7 +15,7 @@ fi
 brew bundle --global
 
 # Brewfile cannot install plugins; the git source lacks Helm 4 verification.
-if command -v helm >/dev/null 2>&1 && ! helm plugin list 2>/dev/null | grep -q "^diff"; then
+if command -v helm >/dev/null 2>&1 && ! helm plugin list 2>/dev/null | grep "^diff" >/dev/null; then
     printf '[INFO] Installing helm-diff plugin...\n'
     helm plugin install --verify=false https://github.com/databus23/helm-diff
 fi
