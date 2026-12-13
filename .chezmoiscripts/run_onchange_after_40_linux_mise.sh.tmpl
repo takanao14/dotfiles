@@ -38,7 +38,12 @@ case "$MISE_INSTALL_SCOPE" in
         readonly MISE_BIN_DIR="${MISE_BIN_DIR:-$HOME/.local/bin}"
         readonly MISE_DATA_DIR="${MISE_DATA_DIR:-$HOME/.local/share/mise}"
         readonly MISE_SYSTEM_FLAG=""
-        readonly HELM_PLUGINS_DIR="${HELM_PLUGINS:-$HOME/.local/share/helm/plugins}"
+        # path.sh may have selected the shared plugins for interactive use.
+        if [[ "${HELM_PLUGINS:-}" == /usr/local/share/helm/plugins || "${HELM_PLUGINS:-}" -ef /usr/local/share/helm/plugins ]]; then
+            readonly HELM_PLUGINS_DIR="$HOME/.local/share/helm/plugins"
+        else
+            readonly HELM_PLUGINS_DIR="${HELM_PLUGINS:-$HOME/.local/share/helm/plugins}"
+        fi
         ;;
     system)
         [[ "$(id -u)" -eq 0 ]] || {
