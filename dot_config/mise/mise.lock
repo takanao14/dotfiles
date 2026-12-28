@@ -37,20 +37,20 @@ url_api = "https://api.github.com/repos/Byron/dua-cli/releases/assets/875215893"
 provenance = "github-attestations"
 
 [[tools."aqua:ClementTsang/bottom"]]
-version = "0.16.0"
+version = "0.16.1"
 backend = "aqua:ClementTsang/bottom"
-specifiers = ["0.16.0"]
+specifiers = ["0.16.1"]
 
 [tools."aqua:ClementTsang/bottom"."platforms.linux-arm64"]
-checksum = "sha256:875cf8a077804e81ba5c8248bc06a88bf0afde434bb93d8accf00264d577c50c"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/937212152"
+checksum = "sha256:0db49818f061daaf60883c22a3af9005d1a7cf7297130f0c6c3d326d1c274f7b"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/942753942"
 provenance = "github-attestations"
 
 [tools."aqua:ClementTsang/bottom"."platforms.linux-x64"]
-checksum = "sha256:4d81e693b797f73e9c12afbf10d808ca03d0ebfc3d3c9ea0dfaae849508dcf2c"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/937212593"
+checksum = "sha256:7e0b3307950d458a97dd0a764a1c9a9427d61eb43d8e314e092059149f325b16"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/942754246"
 provenance = "github-attestations"
 
 [[tools."aqua:FiloSottile/age"]]
